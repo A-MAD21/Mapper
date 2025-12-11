@@ -1,0 +1,93 @@
+show cdp neighbors detail
+-------------------------
+Device ID: RW-Bandar.OKCO.ir
+Entry address(es): 
+  IP address: 10.192.178.1
+Platform: Cisco CISCO2911/K9,  Capabilities: Router Switch IGMP 
+Interface: GigabitEthernet1/0/42,  Port ID (outgoing port): GigabitEthernet0/0
+Holdtime : 175 sec
+
+Version :
+Cisco IOS Software, C2900 Software (C2900-UNIVERSALK9-M), Version 15.0(1)M4, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2010 by Cisco Systems, Inc.
+Compiled Thu 28-Oct-10 18:32 by prod_rel_team
+
+advertisement version: 2
+VTP Management Domain: ''
+Duplex: full
+Management address(es): 
+
+-------------------------
+Device ID: Sw4-Dry-BalayeEdari.OKCO.ir
+Entry address(es): 
+  IP address: 10.192.178.4
+Platform: cisco WS-C2960S-48FPS-L,  Capabilities: Switch IGMP 
+Interface: GigabitEthernet1/0/40,  Port ID (outgoing port): GigabitEthernet1/0/48
+Holdtime : 168 sec
+
+Version :
+Cisco IOS Software, C2960S Software (C2960S-UNIVERSALK9-M), Version 15.0(1)SE2, RELEASE SOFTWARE (fc3)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2011 by Cisco Systems, Inc.
+Compiled Thu 22-Dec-11 00:53 by prod_rel_team
+
+advertisement version: 2
+Protocol Hello:  OUI=0x00000C, Protocol ID=0x0112; payload len=27, value=00000000FFFFFFFF010221FF000000000000108CCFF61700FF0000
+VTP Management Domain: ''
+Native VLAN: 1
+Duplex: full
+Management address(es): 
+  IP address: 10.192.178.4
+
+-------------------------
+Device ID: BAbbad-DHCP
+Entry address(es): 
+  IP address: 190.168.10.249
+Platform: MikroTik,  Capabilities: Router 
+Interface: GigabitEthernet1/0/47,  Port ID (outgoing port): ether2
+Holdtime : 108 sec
+
+Version :
+7.16.2 (stable) 2024-11-26 12:09:40
+
+advertisement version: 1
+Management address(es): 
+
+-------------------------
+Device ID: BAbbad-DHCP
+Entry address(es): 
+  IP address: 10.192.178.253
+Platform: MikroTik,  Capabilities: Router 
+Interface: GigabitEthernet1/0/47,  Port ID (outgoing port): ether1
+Holdtime : 108 sec
+
+Version :
+7.16.2 (stable) 2024-11-26 12:09:40
+
+advertisement version: 1
+Management address(es): 
+
+-------------------------
+Device ID: sw3-Dry-Buffer.OKCO.ir
+Entry address(es): 
+  IP address: 10.192.178.3
+Platform: cisco WS-C2960S-48FPS-L,  Capabilities: Switch IGMP 
+Interface: GigabitEthernet1/0/39,  Port ID (outgoing port): GigabitEthernet1/0/48
+Holdtime : 132 sec
+
+Version :
+Cisco IOS Software, C2960S Software (C2960S-UNIVERSALK9-M), Version 12.2(55)SE5, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2012 by Cisco Systems, Inc.
+Compiled Thu 09-Feb-12 19:22 by prod_rel_team
+
+advertisement version: 2
+Protocol Hello:  OUI=0x00000C, Protocol ID=0x0112; payload len=27, value=00000000FFFFFFFF010221FF00000000000004DAD240B680FF0000
+VTP Management Domain: ''
+Native VLAN: 1
+Duplex: full
+Management address(es): 
+  IP address: 10.192.178.3
+
+SW1-Main-UP#

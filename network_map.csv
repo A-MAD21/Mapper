@@ -1,0 +1,14 @@
+Device ID,IP,Local IF,Remote IF,Capabilities,Seen From
+RW-Bandar.OKCO.ir,10.192.178.1,Gi1/0/42,?,Router Switch IGMP,10.192.178.2
+Sw4-Dry-BalayeEdari.OKCO.ir,10.192.178.4,Gi1/0/40,?,Switch IGMP,10.192.178.2
+BAbbad-DHCP,190.168.10.249,Gi1/0/47,?,Router,10.192.178.2
+BAbbad-DHCP,10.192.178.253,Gi1/0/47,?,Router,10.192.178.2
+sw3-Dry-Buffer.OKCO.ir,10.192.178.3,Gi1/0/39,?,Switch IGMP,10.192.178.2
+SW1-Main-UP.OKCO.ir,10.192.178.2,Gi1/0/48,?,Switch IGMP,10.192.178.4
+SXT-Babbas2,10.192.178.145,Gi1/0/46,?,Router,10.192.178.4
+SXT-Babbas1,10.192.178.144,Gi1/0/46,?,Router,10.192.178.4
+SW1-Main-UP.OKCO.ir,10.192.178.2,Gi1/0/48,?,Switch IGMP,10.192.178.3
+Sw5-Dry-akhar.OKCO.ir,10.192.178.5,Gi1/0/47,?,Switch IGMP,10.192.178.3
+sw3-Dry-Buffer.OKCO.ir,10.192.178.3,Gi1/0/48,?,Switch IGMP,10.192.178.5
+SW6-Cold-Akhar.OKCO.ir,10.192.178.6,Gi1/0/47,?,Switch IGMP,10.192.178.5
+Sw5-Dry-akhar.OKCO.ir,10.192.178.5,Gi2/0/48,?,Switch IGMP,10.192.178.6

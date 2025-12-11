@@ -1,0 +1,52 @@
+show cdp neighbors detail
+-------------------------
+Device ID: SW1-Main-UP.OKCO.ir
+Entry address(es): 
+  IP address: 10.192.178.2
+Platform: cisco WS-C2960S-48FPS-L,  Capabilities: Switch IGMP 
+Interface: GigabitEthernet1/0/48,  Port ID (outgoing port): GigabitEthernet1/0/40
+Holdtime : 127 sec
+
+Version :
+Cisco IOS Software, C2960S Software (C2960S-UNIVERSALK9-M), Version 12.2(55)SE5, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2012 by Cisco Systems, Inc.
+Compiled Thu 09-Feb-12 19:22 by prod_rel_team
+
+advertisement version: 2
+Protocol Hello:  OUI=0x00000C, Protocol ID=0x0112; payload len=27, value=00000000FFFFFFFF010221FF0000000000002C36F8917980FF0000
+VTP Management Domain: ''
+Native VLAN: 1
+Duplex: full
+Management address(es): 
+  IP address: 10.192.178.2
+
+-------------------------
+Device ID: SXT-Babbas2
+Entry address(es): 
+  IP address: 10.192.178.145
+Platform: MikroTik,  Capabilities: Router 
+Interface: GigabitEthernet1/0/46,  Port ID (outgoing port): PTP1/ether1
+Holdtime : 103 sec
+
+Version :
+6.48.6 (long-term)
+
+advertisement version: 1
+Management address(es): 
+
+-------------------------
+Device ID: SXT-Babbas1
+Entry address(es): 
+  IP address: 10.192.178.144
+Platform: MikroTik,  Capabilities: Router 
+Interface: GigabitEthernet1/0/46,  Port ID (outgoing port): PTP2/wlan1
+Holdtime : 63 sec
+
+Version :
+6.48.6 (long-term)
+
+advertisement version: 1
+Management address(es): 
+
+Sw4-Dry-BalayeEdari#

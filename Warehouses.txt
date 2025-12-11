@@ -1,0 +1,5 @@
+Main Warehouse - 10.192.178.2
+East Distribution - 192.168.2.1
+West Storage - 192.168.10.1
+HQ Data Center - 10.0.1.1
+Remote Site A - 172.16.1.1
